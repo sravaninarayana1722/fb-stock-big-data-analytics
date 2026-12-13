@@ -13,9 +13,9 @@ Exploratory data analysis and statistical hypothesis testing on 3,494 daily reco
 ## Research questions and results (α = 0.05)
 | RQ | Test | Result |
 |---|---|---|
-| RQ1 Is trading volume associated with the size of daily price moves? | Spearman correlation | ρ = 0.424, p < 0.001 → reject H0 |
-| RQ2 Do returns differ by day of the week? | Kruskal–Wallis | H = 5.56, p = 0.235 → fail to reject H0 |
-| RQ3 Has volatility changed since 2020? | Brown–Forsythe (Levene) | W = 28.07, p < 0.001 → reject H0 (35.8% → 44.1% annualised) |
+| RQ1 Is trading volume associated with intraday volatility (High − Low)/Close? | Spearman correlation | ρ = 0.603, p < 0.001 → reject H0 |
+| RQ2 Do overnight returns (close → open) differ from intraday returns (open → close)? | Wilcoxon signed-rank | p = 0.069 → fail to reject H0 at 5% |
+| RQ3 Is volatility higher after negative-return days (leverage effect)? | Mann–Whitney U | p = 0.004 → reject H0 |
 | RQ4 Can past returns predict the next day? | Ljung–Box; logistic regression / random forest vs baseline | Tiny autocorrelation; models do not beat the baseline (p = 0.38) |
 
 ## How to run
